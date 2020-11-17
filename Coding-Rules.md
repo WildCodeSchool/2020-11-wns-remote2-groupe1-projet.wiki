@@ -285,4 +285,4 @@ class X implements FooBar {
 ```
 * Otherwise use whatever makes you happy that day.
 
-(Come from here)[https://basarat.gitbook.io/typescript/styleguide#type-vs-interface]
+[Come from --> https://basarat.gitbook.io/typescript/styleguide#type-vs-interface](https://basarat.gitbook.io/typescript/styleguide#type-vs-interface)

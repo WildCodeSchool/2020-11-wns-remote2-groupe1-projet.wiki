@@ -1,4 +1,27 @@
-# Naming Git branch 
+# Naming Git branch
+## Template 
+```
+  (fix/feature/subtask)/NumberJira_name-of-your-task
+```
+
+## Exemple
+```
+  feature/DEVT-12_lorem-ipsum
+```
+# How to do correct commit
+> [doc gitMoji](https://gitmoji.carloscuesta.me/)
+## template
+```
+:emoji: Your text here :emoji:
+```
+## Most use case
+```
+git commit -m " 👽  work on external API 👽  "
+git commit -m " ❇️  Introduce new features ❇️ "
+git commit -m " 📝  Modify doc 📝 "
+git commit -m " 🏗️ Refactoring archi 🏗️ "
+...
+```
 
 
 # TypeScript Style Guide and Coding Conventions

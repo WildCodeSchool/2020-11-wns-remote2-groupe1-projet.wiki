@@ -1,0 +1,1 @@
+![Bd](https://github.com/WildCodeSchool/2020-11-wns-remote2-groupe1-projet/blob/main/docSrc/Diagramme%20vierge.pdf)

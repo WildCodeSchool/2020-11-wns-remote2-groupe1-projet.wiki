@@ -23,6 +23,6 @@ In Terminal Postgres, create a user and databases for your application :
 
 ```sql
 CREATE DATABASE chat_app_db;
-CREATE USER chat_app_db_user WITH ENCRYPTED PASSWORD 'password';
+CREATE USER chat_app_db_user WITH ENCRYPTED PASSWORD 'denver';
 GRANT ALL PRIVILEGES ON DATABASE chat_app_db TO chat_app_db_user;
 ```
